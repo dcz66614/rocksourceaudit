@@ -1,0 +1,12 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="rock-source-audit"
+version="0.1.0"
+description="Audit LuaRocks rockspec external source mutability"
+requires-python=">=3.9"
+[project.scripts]
+rock-source-audit="rock_source_audit.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]

@@ -1,0 +1,402 @@
+[
+ {
+  "module": "sirocco",
+  "version": "0.0.1-5",
+  "leaf": "track_a"
+ },
+ {
+  "module": "zerobranepackage-striptrailingwhitespace",
+  "version": "0.1.0-0",
+  "leaf": "track_a"
+ },
+ {
+  "module": "fsoutcall",
+  "version": "1.0.1-8",
+  "leaf": "track_a"
+ },
+ {
+  "module": "lua-resty-hipchat",
+  "version": "v1.0-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "zerobranepackage-localhelpmenu",
+  "version": "0.1.0-0",
+  "leaf": "track_a"
+ },
+ {
+  "module": "luadbg",
+  "version": "0.1-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "teletraff-mcp",
+  "version": "1.0-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "http-lcurl",
+  "version": "0.1.1-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "kong-request-intercept",
+  "version": "0.1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "luatabledump",
+  "version": "1.0-0",
+  "leaf": "track_a"
+ },
+ {
+  "module": "zerobranepackage-screenshot",
+  "version": "0.1.0-0",
+  "leaf": "track_a"
+ },
+ {
+  "module": "talua",
+  "version": "1.0.1-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "zerobranepackage-overtype",
+  "version": "0.1.0-0",
+  "leaf": "track_a"
+ },
+ {
+  "module": "test-xml-json",
+  "version": "0.1.0-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "moon_test",
+  "version": "1.0-0",
+  "leaf": "track_a"
+ },
+ {
+  "module": "luanet",
+  "version": "1.1.2-0",
+  "leaf": "track_a"
+ },
+ {
+  "module": "lua_pack_cn",
+  "version": "1.0.0-0",
+  "leaf": "track_a"
+ },
+ {
+  "module": "kong-google-recaptcha-plugin",
+  "version": "0.1.0-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "zerobranepackage-analyzeall",
+  "version": "0.1.0-0",
+  "leaf": "track_a"
+ },
+ {
+  "module": "zerobranepackage-moveline",
+  "version": "0.1.0-0",
+  "leaf": "track_a"
+ },
+ {
+  "module": "util",
+  "version": "0-0",
+  "leaf": "track_a"
+ },
+ {
+  "module": "luaphonenumber",
+  "version": "1.0-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "kong-plugin-api-version",
+  "version": "0.1.0-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "lcolorize",
+  "version": "1.0-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "token-handler",
+  "version": "2.0.1-2",
+  "leaf": "track_a"
+ },
+ {
+  "module": "kong-splunk-handler",
+  "version": "1.0.1-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "inboxcabin",
+  "version": "1.0.0-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "kong-log-google",
+  "version": "1.4-6",
+  "leaf": "track_a"
+ },
+ {
+  "module": "kong-plugin-ory-kratos",
+  "version": "0.1.0-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "kong-auth-signature",
+  "version": "0.1.0-4",
+  "leaf": "track_a"
+ },
+ {
+  "module": "evo",
+  "version": "0.76-5",
+  "leaf": "track_a"
+ },
+ {
+  "module": "lusc_luv",
+  "version": "4.0.1-1",
+  "leaf": "track_a"
+ },
+ {
+  "module": "inspect",
+  "version": "3.1.3-0",
+  "leaf": "track_b"
+ },
+ {
+  "module": "gpt-image-2-5",
+  "version": "0.1.0-1",
+  "leaf": "track_b"
+ },
+ {
+  "module": "lua-resty-string",
+  "version": "0.09-0",
+  "leaf": "track_b"
+ },
+ {
+  "module": "memoize",
+  "version": "2.0.0-0",
+  "leaf": "track_b"
+ },
+ {
+  "module": "compress.lzma",
+  "version": "0.0.1-1",
+  "leaf": "track_b"
+ },
+ {
+  "module": "abacatepaysdk",
+  "version": "1.0-0",
+  "leaf": "track_b"
+ },
+ {
+  "module": "descartavel",
+  "version": "0.3.0-1",
+  "leaf": "track_b"
+ },
+ {
+  "module": "nextssl",
+  "version": "0.0.3-1",
+  "leaf": "track_b"
+ },
+ {
+  "module": "ezserv",
+  "version": "1.3-1",
+  "leaf": "track_b"
+ },
+ {
+  "module": "treap",
+  "version": "0.1.0-1",
+  "leaf": "track_b"
+ },
+ {
+  "module": "santoku-imap",
+  "version": "0.6.1-1",
+  "leaf": "track_b"
+ },
+ {
+  "module": "anarchy32",
+  "version": "1.0-2",
+  "leaf": "track_b"
+ },
+ {
+  "module": "rsast-lua",
+  "version": "0.4.7-1",
+  "leaf": "track_b"
+ },
+ {
+  "module": "gamecake-sod",
+  "version": "0.9-261005",
+  "leaf": "track_b"
+ },
+ {
+  "module": "lux-lua",
+  "version": "0.55.11-1",
+  "leaf": "track_b"
+ },
+ {
+  "module": "piper",
+  "version": "0.2.1-1",
+  "leaf": "track_b"
+ },
+ {
+  "module": "kong-cassandra",
+  "version": "0.5-8",
+  "leaf": "clean"
+ },
+ {
+  "module": "pash",
+  "version": "1.0-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "vexilla_client",
+  "version": "0.0.1-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "luafft",
+  "version": "1.2-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "jumbleberry-statsd",
+  "version": "3.0.2-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "kong-to-waf",
+  "version": "1.0.1-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "lauxhlib",
+  "version": "0.6.3-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "lua-xz",
+  "version": "0.0.1-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "luaserialization",
+  "version": "1.3.0-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "pgmoon-mashape",
+  "version": "2.0.1-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "assertex",
+  "version": "0.3.1-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "grail",
+  "version": "1.1.0-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "loldb",
+  "version": "0.0.1-0",
+  "leaf": "clean"
+ },
+ {
+  "module": "gonapps-url-encoder",
+  "version": "1.0-3",
+  "leaf": "clean"
+ },
+ {
+  "module": "mobdebug",
+  "version": "0.80-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "wtf-plugin-honeybot-fake-asa-data",
+  "version": "0.1-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "fredy",
+  "version": "0.1.2-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "lua-exprtk",
+  "version": "0.2-1",
+  "leaf": "clean"
+ },
+ {
+  "module": "kong-plugin-html-replacer",
+  "version": "0.1-0",
+  "leaf": "clean"
+ },
+ {
+  "module": "inline",
+  "version": "0.1-0",
+  "leaf": "clean"
+ },
+ {
+  "module": "pato",
+  "version": "0.2.0-0",
+  "leaf": "clean"
+ },
+ {
+  "module": "lua-resty-kafka",
+  "version": "0.23-0",
+  "leaf": "clean"
+ },
+ {
+  "module": "functorflow",
+  "version": "0",
+  "leaf": "parse_error"
+ },
+ {
+  "module": "lua-bcrypt",
+  "version": "0.01-1",
+  "leaf": "parse_error"
+ },
+ {
+  "module": "hook_nt_create_file",
+  "version": "0.1-1",
+  "leaf": "parse_error"
+ },
+ {
+  "module": "mare",
+  "version": "0.0.1-1",
+  "leaf": "parse_error"
+ },
+ {
+  "module": "lspec",
+  "version": "0.0-1",
+  "leaf": "parse_error"
+ },
+ {
+  "module": "kong-plugin-kong-rhsso",
+  "version": "0.2.0-1",
+  "leaf": "parse_error"
+ },
+ {
+  "module": "moonglfw",
+  "version": "1.0-1",
+  "leaf": "parse_error"
+ },
+ {
+  "module": "luabatteries",
+  "version": "0.1",
+  "leaf": "parse_error"
+ },
+ {
+  "module": "wespike",
+  "version": "0.0-1",
+  "leaf": "parse_error"
+ },
+ {
+  "module": "kong-oauth2-ext",
+  "version": "0.0.1-0",
+  "leaf": "parse_error"
+ }
+]

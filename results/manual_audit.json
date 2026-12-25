@@ -1,0 +1,1159 @@
+[
+ {
+  "module": "sirocco",
+  "version": "0.0.1-5",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_unpinned_head"
+  ],
+  "url": "git://github.com/giann/sirocco",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/giann/sirocco tag=None branch=None md5=absent; A1_vcs_unpinned_head matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/giann/sirocco\","
+ },
+ {
+  "module": "zerobranepackage-striptrailingwhitespace",
+  "version": "0.1.0-0",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_branch"
+  ],
+  "url": "git://github.com/pkulchenko/ZeroBranePackage.git",
+  "tag": null,
+  "branch": "master",
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/pkulchenko/ZeroBranePackage.git tag=None branch=master md5=absent; A1_vcs_branch matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/pkulchenko/ZeroBranePackage.git\",\r\n branch = \"master\""
+ },
+ {
+  "module": "fsoutcall",
+  "version": "1.0.1-8",
+  "leaf": "track_a",
+  "reasons": [
+   "A3_plaintext_no_md5"
+  ],
+  "url": "http://60.205.170.164/fsoutcall-1.0.1-8.tar.gz",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=http://60.205.170.164/fsoutcall-1.0.1-8.tar.gz tag=None branch=None md5=absent; A3_plaintext_no_md5 matches frozen Track A definition.",
+  "source_table": "url = \"http://60.205.170.164/fsoutcall-1.0.1-8.tar.gz\",\n   file = \"fsoutcall-1.0.1-8.tar.gz\""
+ },
+ {
+  "module": "lua-resty-hipchat",
+  "version": "v1.0-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_unpinned_head"
+  ],
+  "url": "git://github.com/jamesmarlowe/lua-resty-hipchat.git",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/jamesmarlowe/lua-resty-hipchat.git tag=None branch=None md5=absent; A1_vcs_unpinned_head matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/jamesmarlowe/lua-resty-hipchat.git\""
+ },
+ {
+  "module": "zerobranepackage-localhelpmenu",
+  "version": "0.1.0-0",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_branch"
+  ],
+  "url": "git://github.com/pkulchenko/ZeroBranePackage.git",
+  "tag": null,
+  "branch": "master",
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/pkulchenko/ZeroBranePackage.git tag=None branch=master md5=absent; A1_vcs_branch matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/pkulchenko/ZeroBranePackage.git\",\r\n branch = \"master\""
+ },
+ {
+  "module": "luadbg",
+  "version": "0.1-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_unpinned_head"
+  ],
+  "url": "git://github.com/pratikac/luadbg",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/pratikac/luadbg tag=None branch=None md5=absent; A1_vcs_unpinned_head matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/pratikac/luadbg\","
+ },
+ {
+  "module": "teletraff-mcp",
+  "version": "1.0-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A2_moving_archive"
+  ],
+  "url": "https://github.com/oxxxymiron4308/teletraff-mcp-client/archive/refs/heads/main.zip",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=https://github.com/oxxxymiron4308/teletraff-mcp-client/archive/refs/heads/main.zip tag=None branch=None md5=absent; A2_moving_archive matches frozen Track A definition.",
+  "source_table": "url = \"https://github.com/oxxxymiron4308/teletraff-mcp-client/archive/refs/heads/main.zip\",\n   dir = \"teletraff-mcp-client-main\""
+ },
+ {
+  "module": "http-lcurl",
+  "version": "0.1.1-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_unpinned_head"
+  ],
+  "url": "git://github.com/saspivey98/http-lcurl",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/saspivey98/http-lcurl tag=None branch=None md5=absent; A1_vcs_unpinned_head matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/saspivey98/http-lcurl\","
+ },
+ {
+  "module": "kong-request-intercept",
+  "version": "0.1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_unpinned_head"
+  ],
+  "url": "git://github.com/GreatWriter/kong-request-intercept",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/GreatWriter/kong-request-intercept tag=None branch=None md5=absent; A1_vcs_unpinned_head matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/GreatWriter/kong-request-intercept\","
+ },
+ {
+  "module": "luatabledump",
+  "version": "1.0-0",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_unpinned_head"
+  ],
+  "url": "git://github.com/rangercyh/luaTableDump.git",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/rangercyh/luaTableDump.git tag=None branch=None md5=absent; A1_vcs_unpinned_head matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/rangercyh/luaTableDump.git\""
+ },
+ {
+  "module": "zerobranepackage-screenshot",
+  "version": "0.1.0-0",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_branch"
+  ],
+  "url": "git://github.com/pkulchenko/ZeroBranePackage.git",
+  "tag": null,
+  "branch": "master",
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/pkulchenko/ZeroBranePackage.git tag=None branch=master md5=absent; A1_vcs_branch matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/pkulchenko/ZeroBranePackage.git\",\r\n branch = \"master\""
+ },
+ {
+  "module": "talua",
+  "version": "1.0.1-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_branch"
+  ],
+  "url": "git+https://github.com/azoyan/talua.git",
+  "tag": null,
+  "branch": "main",
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+https://github.com/azoyan/talua.git tag=None branch=main md5=absent; A1_vcs_branch matches frozen Track A definition.",
+  "source_table": "url = \"git+https://github.com/azoyan/talua.git\",\n   branch = \"main\""
+ },
+ {
+  "module": "zerobranepackage-overtype",
+  "version": "0.1.0-0",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_branch"
+  ],
+  "url": "git://github.com/pkulchenko/ZeroBranePackage.git",
+  "tag": null,
+  "branch": "master",
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/pkulchenko/ZeroBranePackage.git tag=None branch=master md5=absent; A1_vcs_branch matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/pkulchenko/ZeroBranePackage.git\",\r\n branch = \"master\""
+ },
+ {
+  "module": "test-xml-json",
+  "version": "0.1.0-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_branch"
+  ],
+  "url": "git+https://github.com/BA-DipikaShekhawat/kong-plugin-test-xml-json.git",
+  "tag": null,
+  "branch": "main",
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "branch=git_checkout resolves via locals to the package version string; leaf A follows the frozen branch-field rule, counted in the version-like-branch sensitivity.",
+  "source_table": "url = \"git+https://github.com/\"..github_account_name..\"/\"..github_repo_name..\".git\",\n  branch = git_checkout,"
+ },
+ {
+  "module": "moon_test",
+  "version": "1.0-0",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_moving_tag"
+  ],
+  "url": "git://github.com/tomieiro/moon_test",
+  "tag": "master",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/tomieiro/moon_test tag=master branch=None md5=absent; A1_vcs_moving_tag matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/tomieiro/moon_test\",\n    tag = \"master\""
+ },
+ {
+  "module": "luanet",
+  "version": "1.1.2-0",
+  "leaf": "track_a",
+  "reasons": [
+   "A3_plaintext_no_md5"
+  ],
+  "url": "http://github.com/mbalmer/luapgsql/archive/1.1.2.zip",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=http://github.com/mbalmer/luapgsql/archive/1.1.2.zip tag=None branch=None md5=absent; A3_plaintext_no_md5 matches frozen Track A definition.",
+  "source_table": "url = \"http://github.com/mbalmer/luapgsql/archive/1.1.2.zip\";\n\tdir = \"luanet-1.1.2\";"
+ },
+ {
+  "module": "lua_pack_cn",
+  "version": "1.0.0-0",
+  "leaf": "track_a",
+  "reasons": [
+   "A3_plaintext_no_md5"
+  ],
+  "url": "http://10.206.230.177:8080/lua-pack-1.0.5.tar.gz",
+  "tag": "1.0.0",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "plain http tarball from a raw IP, tag field does not make it VCS (archive URL), no md5: A3 correct.",
+  "source_table": "url = \"http://10.206.230.177:8080/lua-pack-1.0.5.tar.gz\",\r\n   tag = \"1.0.0\""
+ },
+ {
+  "module": "kong-google-recaptcha-plugin",
+  "version": "0.1.0-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_moving_tag"
+  ],
+  "url": "git://github.com/gustoliv/kong-google-recaptcha-plugin",
+  "tag": "main",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/gustoliv/kong-google-recaptcha-plugin tag=main branch=None md5=absent; A1_vcs_moving_tag matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/gustoliv/kong-google-recaptcha-plugin\",\r\n  tag = \"main\""
+ },
+ {
+  "module": "zerobranepackage-analyzeall",
+  "version": "0.1.0-0",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_branch"
+  ],
+  "url": "git://github.com/pkulchenko/ZeroBranePackage.git",
+  "tag": null,
+  "branch": "master",
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/pkulchenko/ZeroBranePackage.git tag=None branch=master md5=absent; A1_vcs_branch matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/pkulchenko/ZeroBranePackage.git\",\r\n branch = \"master\""
+ },
+ {
+  "module": "zerobranepackage-moveline",
+  "version": "0.1.0-0",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_branch"
+  ],
+  "url": "git://github.com/pkulchenko/ZeroBranePackage.git",
+  "tag": null,
+  "branch": "master",
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/pkulchenko/ZeroBranePackage.git tag=None branch=master md5=absent; A1_vcs_branch matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/pkulchenko/ZeroBranePackage.git\",\r\n branch = \"master\""
+ },
+ {
+  "module": "util",
+  "version": "0-0",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_branch"
+  ],
+  "url": "git://github.com/akfidjeland/lua-util",
+  "tag": null,
+  "branch": "master",
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/akfidjeland/lua-util tag=None branch=master md5=absent; A1_vcs_branch matches frozen Track A definition.",
+  "source_table": "url = 'git://github.com/akfidjeland/lua-util',\n    branch = 'master'"
+ },
+ {
+  "module": "luaphonenumber",
+  "version": "1.0-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_unpinned_head"
+  ],
+  "url": "git://github.com/singlecomm/luaphonenumber",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/singlecomm/luaphonenumber tag=None branch=None md5=absent; A1_vcs_unpinned_head matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/singlecomm/luaphonenumber\""
+ },
+ {
+  "module": "kong-plugin-api-version",
+  "version": "0.1.0-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_branch"
+  ],
+  "url": "git+https://github.com/Kong/kong-plugin.git",
+  "tag": null,
+  "branch": "0.1.0",
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "branch=git_checkout resolves to package_version; A per frozen branch-field rule, in version-like-branch sensitivity.",
+  "source_table": "url = \"git+https://github.com/\"..github_account_name..\"/\"..github_repo_name..\".git\",\n  branch = git_checkout,"
+ },
+ {
+  "module": "lcolorize",
+  "version": "1.0-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A3_plaintext_no_md5"
+  ],
+  "url": "http://test.mk16.de/scriptFiles/lcolorize.lua",
+  "tag": "v1.0",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "plain http single .lua file, no md5: A3 correct despite tag field.",
+  "source_table": "url = \"http://test.mk16.de/scriptFiles/lcolorize.lua\",\r\n\ttag = \"v1.0\""
+ },
+ {
+  "module": "token-handler",
+  "version": "2.0.1-2",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_unpinned_head"
+  ],
+  "url": "git+ssh://git@bitbucket.globalx.com.au:7999/GIA/token-handler.git",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+ssh://git@bitbucket.globalx.com.au:7999/GIA/token-handler.git tag=None branch=None md5=absent; A1_vcs_unpinned_head matches frozen Track A definition.",
+  "source_table": "url = \"git+ssh://git@bitbucket.globalx.com.au:7999/GIA/token-handler.git\""
+ },
+ {
+  "module": "kong-splunk-handler",
+  "version": "1.0.1-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_moving_tag",
+   "A3_git_plaintext_non_github"
+  ],
+  "url": "git://https://github.com/lordgreg/kong-splunk-handler",
+  "tag": "master",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "malformed git://https:// URL with tag=master: moving tag A1 correct; non-GitHub-host parse also flags plaintext.",
+  "source_table": "url = \"git://https://github.com/lordgreg/kong-splunk-handler\",\n    tag = \"master\",\n    dir = \"kong-splunk-handler\""
+ },
+ {
+  "module": "inboxcabin",
+  "version": "1.0.0-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_unpinned_head"
+  ],
+  "url": "git+https://gitea.com/inboxcabin/inboxcabin.git",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+https://gitea.com/inboxcabin/inboxcabin.git tag=None branch=None md5=absent; A1_vcs_unpinned_head matches frozen Track A definition.",
+  "source_table": "url = \"git+https://gitea.com/inboxcabin/inboxcabin.git\""
+ },
+ {
+  "module": "kong-log-google",
+  "version": "1.4-6",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_unpinned_head"
+  ],
+  "url": "git://github.com/yesinteractive/kong-log-google.git",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/yesinteractive/kong-log-google.git tag=None branch=None md5=absent; A1_vcs_unpinned_head matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/yesinteractive/kong-log-google.git\""
+ },
+ {
+  "module": "kong-plugin-ory-kratos",
+  "version": "0.1.0-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_branch"
+  ],
+  "url": "git+https://github.com/starton-io/kong-plugin-ory-kratos.git",
+  "tag": null,
+  "branch": "0.1.0",
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "branch=git_checkout resolves to package_version; A per frozen branch-field rule, in version-like-branch sensitivity.",
+  "source_table": "url = \"git+https://github.com/\"..github_account_name..\"/\"..github_repo_name..\".git\",\n  branch = git_checkout,"
+ },
+ {
+  "module": "kong-auth-signature",
+  "version": "0.1.0-4",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_unpinned_head"
+  ],
+  "url": "git://github.com/thanhdongnguyen/kong-auth-signature",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/thanhdongnguyen/kong-auth-signature tag=None branch=None md5=absent; A1_vcs_unpinned_head matches frozen Track A definition.",
+  "source_table": "url = \"git://github.com/thanhdongnguyen/kong-auth-signature\""
+ },
+ {
+  "module": "evo",
+  "version": "0.76-5",
+  "leaf": "track_a",
+  "reasons": [
+   "A2_moving_archive"
+  ],
+  "url": "https://github.com/0xh7/evo/archive/refs/heads/main.zip",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=https://github.com/0xh7/evo/archive/refs/heads/main.zip tag=None branch=None md5=absent; A2_moving_archive matches frozen Track A definition.",
+  "source_table": "url = \"https://github.com/0xh7/evo/archive/refs/heads/main.zip\",\r\n    dir = \"evo-main\""
+ },
+ {
+  "module": "lusc_luv",
+  "version": "4.0.1-1",
+  "leaf": "track_a",
+  "reasons": [
+   "A1_vcs_branch"
+  ],
+  "url": "git+https://github.com/svermeulen/lusc_luv.git",
+  "tag": null,
+  "branch": "main",
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+https://github.com/svermeulen/lusc_luv.git tag=None branch=main md5=absent; A1_vcs_branch matches frozen Track A definition.",
+  "source_table": "url = \"git+https://github.com/svermeulen/lusc_luv.git\",\r\n   branch = \"main\""
+ },
+ {
+  "module": "inspect",
+  "version": "3.1.3-0",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://github.com/kikito/inspect.lua/archive/v3.1.3.tar.gz",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://github.com/kikito/inspect.lua/archive/v3.1.3.tar.gz with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://github.com/kikito/inspect.lua/archive/v3.1.3.tar.gz\",\n  dir = \"inspect.lua-3.1.3\""
+ },
+ {
+  "module": "gpt-image-2-5",
+  "version": "0.1.0-1",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "file:///Volumes/\u4e0d\u665a/web\u51fa\u6d77\u7f51\u7ad9/\u9ad8\u8d28\u91cf\u8f6f\u4ef6\u5305\u5916\u94fe/gpt_image_2_5_luarocks/gpt-image-2-5-0.1.0.tar.gz",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "file:// local path archive, no md5: B per frozen non-VCS-archive rule; boundary case, not an external fetch.",
+  "source_table": "url = \"file:///Volumes/\u4e0d\u665a/web\u51fa\u6d77\u7f51\u7ad9/\u9ad8\u8d28\u91cf\u8f6f\u4ef6\u5305\u5916\u94fe/gpt_image_2_5_luarocks/gpt-image-2-5-0.1.0.tar.gz\""
+ },
+ {
+  "module": "lua-resty-string",
+  "version": "0.09-0",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://github.com/openresty/lua-resty-string/archive/v0.09.tar.gz",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://github.com/openresty/lua-resty-string/archive/v0.09.tar.gz with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://github.com/openresty/lua-resty-string/archive/v0.09.tar.gz\",\n  dir = \"lua-resty-string-0.09\""
+ },
+ {
+  "module": "memoize",
+  "version": "2.0.0-0",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://github.com/kikito/memoize.lua/archive/v2.0.0.tar.gz",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://github.com/kikito/memoize.lua/archive/v2.0.0.tar.gz with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://github.com/kikito/memoize.lua/archive/v2.0.0.tar.gz\",\n  dir = \"memoize.lua-2.0.0\""
+ },
+ {
+  "module": "compress.lzma",
+  "version": "0.0.1-1",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://github.com/osch/lua-compress/archive/v0.0.1.zip",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://github.com/osch/lua-compress/archive/v0.0.1.zip with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://github.com/osch/lua-compress/archive/v\"..versionNumber..\".zip\",\n  dir = \"lua-compress-\"..versionNumber,"
+ },
+ {
+  "module": "abacatepaysdk",
+  "version": "1.0-0",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://github.com/EricksonLOOP/abacatepay-lua-sdk/archive/refs/tags/v1.0.tar.gz",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "https refs/tags archive but md5 is empty string: B correct.",
+  "source_table": "url = \"https://github.com/EricksonLOOP/abacatepay-lua-sdk/archive/refs/tags/v1.0.tar.gz\",\r\n   md5 = \"\""
+ },
+ {
+  "module": "descartavel",
+  "version": "0.3.0-1",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://github.com/y-akulau/descartavel/archive/v0.3.0.tar.gz",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://github.com/y-akulau/descartavel/archive/v0.3.0.tar.gz with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://github.com/y-akulau/descartavel/archive/v0.3.0.tar.gz\""
+ },
+ {
+  "module": "nextssl",
+  "version": "0.0.3-1",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://github.com/QudsLab/NextSSL/releases/download/v0.0.3/nextssl-lua-0.0.3.tar.gz",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://github.com/QudsLab/NextSSL/releases/download/v0.0.3/nextssl-lua-0.0.3.tar.gz with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://github.com/QudsLab/NextSSL/releases/download/v\" .. release .. \"/nextssl-lua-\" .. release .. \".tar.gz\",\n   dir = \"nextssl-lua-\" .. release,"
+ },
+ {
+  "module": "ezserv",
+  "version": "1.3-1",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://github.com/esophagus-now/lua_ezserv/archive/refs/tags/ezserv-1.3.tar.gz",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://github.com/esophagus-now/lua_ezserv/archive/refs/tags/ezserv-1.3.tar.gz with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://github.com/esophagus-now/lua_ezserv/archive/refs/tags/ezserv-1.3.tar.gz\",\n   dir = \"lua_ezserv-ezserv-1.3\""
+ },
+ {
+  "module": "treap",
+  "version": "0.1.0-1",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://github.com/Yonaba/treap.lua/archive/treap.lua-0.1.0-1.tar.gz",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://github.com/Yonaba/treap.lua/archive/treap.lua-0.1.0-1.tar.gz with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://github.com/Yonaba/treap.lua/archive/treap.lua-0.1.0-1.tar.gz\",\r\n   dir = \"treap.lua-treap.lua-0.1.0-1\""
+ },
+ {
+  "module": "santoku-imap",
+  "version": "0.6.1-1",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://releases.santoku.dev/santoku-imap/0.6.1-1/santoku-imap-0.6.1-1.tar.gz",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://releases.santoku.dev/santoku-imap/0.6.1-1/santoku-imap-0.6.1-1.tar.gz with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://releases.santoku.dev/santoku-imap/0.6.1-1/santoku-imap-0.6.1-1.tar.gz\","
+ },
+ {
+  "module": "anarchy32",
+  "version": "1.0-2",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://cs.wellesley.edu/~pmwh/anarchy/lua/anarchy32.lua",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://cs.wellesley.edu/~pmwh/anarchy/lua/anarchy32.lua with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://cs.wellesley.edu/~pmwh/anarchy/lua/anarchy32.lua\""
+ },
+ {
+  "module": "rsast-lua",
+  "version": "0.4.7-1",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://github.com/benniekiss/rs-mod-lua/archive/refs/tags/rsast-lua-v0.4.7.zip",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://github.com/benniekiss/rs-mod-lua/archive/refs/tags/rsast-lua-v0.4.7.zip with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://github.com/benniekiss/rs-mod-lua/archive/refs/tags/rsast-lua-v0.4.7.zip\",\n\tdir = \"rs-mod-lua-rsast-lua-v0.4.7\","
+ },
+ {
+  "module": "gamecake-sod",
+  "version": "0.9-261005",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "file:///home/kriss/devcake/gamecake/rocks/sod/src.zip",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "file:// local path zip, no md5: B per frozen rule; boundary case.",
+  "source_table": "dir=\"src\",\n url=\"file:///home/kriss/devcake/gamecake/rocks/sod/src.zip\","
+ },
+ {
+  "module": "lux-lua",
+  "version": "0.55.11-1",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://github.com/lumen-oss/lux/archive/refs/tags/v0.55.11.zip",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://github.com/lumen-oss/lux/archive/refs/tags/v0.55.11.zip with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://github.com/lumen-oss/lux/archive/refs/tags/v0.55.11.zip\","
+ },
+ {
+  "module": "piper",
+  "version": "0.2.1-1",
+  "leaf": "track_b",
+  "reasons": [
+   "B_archive_no_md5"
+  ],
+  "url": "https://github.com/BirdeeHub/shelly/archive/v0.2.1.zip",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: https/file archive https://github.com/BirdeeHub/shelly/archive/v0.2.1.zip with no md5 and no moving ref; Track B (separate from headline) correct.",
+  "source_table": "url = \"https://github.com/BirdeeHub/shelly/archive/v0.2.1.zip\","
+ },
+ {
+  "module": "kong-cassandra",
+  "version": "0.5-8",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git://github.com/mashape/lua-resty-cassandra",
+  "tag": "v0.5-8",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/mashape/lua-resty-cassandra tag=v0.5-8 md5=absent; pinned/non-moving, clean correct (git://github.com auto-converted by LuaRocks>=3.8).",
+  "source_table": "url = \"git://github.com/mashape/lua-resty-cassandra\",\n   tag = \"v0.5-8\""
+ },
+ {
+  "module": "pash",
+  "version": "1.0-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git://github.com/cdrubin/pash",
+  "tag": "1.0-1",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/cdrubin/pash tag=1.0-1 md5=absent; pinned/non-moving, clean correct (git://github.com auto-converted by LuaRocks>=3.8).",
+  "source_table": "url = \"git://github.com/cdrubin/pash\",\n   tag = \"1.0-1\""
+ },
+ {
+  "module": "vexilla_client",
+  "version": "0.0.1-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git://github.com/vexilla/client-lua",
+  "tag": "v0.0.1",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/vexilla/client-lua tag=v0.0.1 md5=absent; pinned/non-moving, clean correct (git://github.com auto-converted by LuaRocks>=3.8).",
+  "source_table": "url = \"git://github.com/vexilla/client-lua\",\n   tag = \"v0.0.1\""
+ },
+ {
+  "module": "luafft",
+  "version": "1.2-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git://github.com/h4rm/luafft",
+  "tag": "v1.2",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/h4rm/luafft tag=v1.2 md5=absent; pinned/non-moving, clean correct (git://github.com auto-converted by LuaRocks>=3.8).",
+  "source_table": "url = \"git://github.com/h4rm/luafft\",\n  tag = \"v1.2\","
+ },
+ {
+  "module": "jumbleberry-statsd",
+  "version": "3.0.2-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git://github.com/jumbleberry/lua-resty-statsd.git",
+  "tag": "v3.0.2-resty",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/jumbleberry/lua-resty-statsd.git tag=v3.0.2-resty md5=absent; pinned/non-moving, clean correct (git://github.com auto-converted by LuaRocks>=3.8).",
+  "source_table": "url = \"git://github.com/jumbleberry/lua-resty-statsd.git\",\n  tag = \"v3.0.2-resty\""
+ },
+ {
+  "module": "kong-to-waf",
+  "version": "1.0.1-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git://github.com/cloudblue/kong-to-waf",
+  "tag": "1.0.1",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/cloudblue/kong-to-waf tag=1.0.1 md5=absent; pinned/non-moving, clean correct (git://github.com auto-converted by LuaRocks>=3.8).",
+  "source_table": "url = \"git://github.com/cloudblue/kong-to-waf\",\n  tag = \"1.0.1\""
+ },
+ {
+  "module": "lauxhlib",
+  "version": "0.6.3-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git+https://github.com/mah0x211/lauxhlib.git",
+  "tag": "v0.6.3",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+https://github.com/mah0x211/lauxhlib.git tag=v0.6.3 md5=absent; pinned/non-moving, clean correct.",
+  "source_table": "url = \"git+https://github.com/mah0x211/lauxhlib.git\",\n    tag = \"v0.6.3\","
+ },
+ {
+  "module": "lua-xz",
+  "version": "0.0.1-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git+https://github.com/luau-project/lua-xz",
+  "tag": "v0.0.1",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+https://github.com/luau-project/lua-xz tag=v0.0.1 md5=absent; pinned/non-moving, clean correct.",
+  "source_table": "url = \"git+https://github.com/luau-project/lua-xz\",\n   tag = \"v\" .. raw_version"
+ },
+ {
+  "module": "luaserialization",
+  "version": "1.3.0-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git+https://github.com/thewizardplusplus/luaserialization.git",
+  "tag": "v1.3.0",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+https://github.com/thewizardplusplus/luaserialization.git tag=v1.3.0 md5=absent; pinned/non-moving, clean correct.",
+  "source_table": "url = \"git+https://github.com/thewizardplusplus/luaserialization.git\",\n  tag = \"v1.3.0\","
+ },
+ {
+  "module": "pgmoon-mashape",
+  "version": "2.0.1-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git://github.com/Mashape/pgmoon.git",
+  "tag": "2.0.1",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/Mashape/pgmoon.git tag=2.0.1 md5=absent; pinned/non-moving, clean correct (git://github.com auto-converted by LuaRocks>=3.8).",
+  "source_table": "url = \"git://github.com/Mashape/pgmoon.git\",\n  tag = \"2.0.1\""
+ },
+ {
+  "module": "assertex",
+  "version": "0.3.1-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git+https://github.com/mah0x211/lua-assertex.git",
+  "tag": "v0.3.1",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+https://github.com/mah0x211/lua-assertex.git tag=v0.3.1 md5=absent; pinned/non-moving, clean correct.",
+  "source_table": "url = 'git+https://github.com/mah0x211/lua-assertex.git',\n    tag = 'v0.3.1'"
+ },
+ {
+  "module": "grail",
+  "version": "1.1.0-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git+https://github.com/Omikhleia/grail.git",
+  "tag": "v1.1.0",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+https://github.com/Omikhleia/grail.git tag=v1.1.0 md5=absent; pinned/non-moving, clean correct.",
+  "source_table": "url = \"git+https://github.com/Omikhleia/grail.git\",\n  tag = \"v1.1.0\","
+ },
+ {
+  "module": "loldb",
+  "version": "0.0.1-0",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git+https://github.com/fnordpipe/loldb.git",
+  "tag": "v0.0.1",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+https://github.com/fnordpipe/loldb.git tag=v0.0.1 md5=absent; pinned/non-moving, clean correct.",
+  "source_table": "url = \"git+https://github.com/fnordpipe/loldb.git\",\n  tag = \"v0.0.1\","
+ },
+ {
+  "module": "gonapps-url-encoder",
+  "version": "1.0-3",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git://github.com/gonapps-org/gonapps-lua-url-encoder",
+  "tag": "v1.0-3",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/gonapps-org/gonapps-lua-url-encoder tag=v1.0-3 md5=absent; pinned/non-moving, clean correct (git://github.com auto-converted by LuaRocks>=3.8).",
+  "source_table": "url = \"git://github.com/gonapps-org/gonapps-lua-url-encoder\",\n    tag = \"v1.0-3\""
+ },
+ {
+  "module": "mobdebug",
+  "version": "0.80-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git://github.com/pkulchenko/MobDebug.git",
+  "tag": "0.80",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/pkulchenko/MobDebug.git tag=0.80 md5=absent; pinned/non-moving, clean correct (git://github.com auto-converted by LuaRocks>=3.8).",
+  "source_table": "url = \"git://github.com/pkulchenko/MobDebug.git\",\r\n   tag = \"0.80\""
+ },
+ {
+  "module": "wtf-plugin-honeybot-fake-asa-data",
+  "version": "0.1-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git+https://github.com/honeybot/wtf-plugin-honeybot-fake-asa",
+  "tag": "0.1",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+https://github.com/honeybot/wtf-plugin-honeybot-fake-asa tag=0.1 md5=absent; pinned/non-moving, clean correct.",
+  "source_table": "url = \"git+https://github.com/honeybot/wtf-plugin-honeybot-fake-asa\",\n   tag = \"0.1\""
+ },
+ {
+  "module": "fredy",
+  "version": "0.1.2-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git+https://github.com/Ludi-Framework/fredy.git",
+  "tag": "v0.1.2",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+https://github.com/Ludi-Framework/fredy.git tag=v0.1.2 md5=absent; pinned/non-moving, clean correct.",
+  "source_table": "url = \"git+https://github.com/Ludi-Framework/fredy.git\",\n   tag = \"v0.1.2\""
+ },
+ {
+  "module": "lua-exprtk",
+  "version": "0.2-1",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git://github.com/chrislo1976/lua-exprtk",
+  "tag": "v0.2",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/chrislo1976/lua-exprtk tag=v0.2 md5=absent; pinned/non-moving, clean correct (git://github.com auto-converted by LuaRocks>=3.8).",
+  "source_table": "url = \"git://github.com/chrislo1976/lua-exprtk\",\n  tag = \"v0.2\""
+ },
+ {
+  "module": "kong-plugin-html-replacer",
+  "version": "0.1-0",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "https://github.com/chamedoon/kong-plugin-html-replacer.git",
+  "tag": "v0.1-0",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=https://github.com/chamedoon/kong-plugin-html-replacer.git tag=v0.1-0 md5=absent; pinned/non-moving, clean correct.",
+  "source_table": "url = \"https://github.com/chamedoon/kong-plugin-html-replacer.git\",\n  tag = \"v0.1-0\""
+ },
+ {
+  "module": "inline",
+  "version": "0.1-0",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git://github.com/AricHasting/inline",
+  "tag": "v0.1.0",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git://github.com/AricHasting/inline tag=v0.1.0 md5=absent; pinned/non-moving, clean correct (git://github.com auto-converted by LuaRocks>=3.8).",
+  "source_table": "url = \"git://github.com/AricHasting/inline\",\n   tag = \"v0.1.0\""
+ },
+ {
+  "module": "pato",
+  "version": "0.2.0-0",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "https://github.com/aiq/pato/archive/v0.2.0.tar.gz",
+  "tag": null,
+  "branch": null,
+  "md5_present": true,
+  "agree": true,
+  "manual_note": "Read source table: url=https://github.com/aiq/pato/archive/v0.2.0.tar.gz tag=None md5=present; pinned/non-moving, clean correct.",
+  "source_table": "url = \"https://github.com/aiq/pato/archive/v0.2.0.tar.gz\",\n   md5 = \"7085af32b546dd6e9f94fc77fed61018\",\n   dir = \"pato-0.2.0\""
+ },
+ {
+  "module": "lua-resty-kafka",
+  "version": "0.23-0",
+  "leaf": "clean",
+  "reasons": [],
+  "url": "git+https://github.com/doujiang24/lua-resty-kafka",
+  "tag": "v0.23",
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: url=git+https://github.com/doujiang24/lua-resty-kafka tag=v0.23 md5=absent; pinned/non-moving, clean correct.",
+  "source_table": "url = \"git+https://github.com/doujiang24/lua-resty-kafka\",\n   tag = \"v0.23\""
+ },
+ {
+  "module": "functorflow",
+  "version": "0",
+  "leaf": "parse_error",
+  "reasons": [
+   "no_source_url"
+  ],
+  "url": "...",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: 'url = \"...\"'; no usable external source URL, parse_error correct.",
+  "source_table": "url = \"...\""
+ },
+ {
+  "module": "lua-bcrypt",
+  "version": "0.01-1",
+  "leaf": "parse_error",
+  "reasons": [
+   "no_source_url"
+  ],
+  "url": "/home/govna/luabcrypt",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: 'url = \"/home/govna/luabcrypt\"'; no usable external source URL, parse_error correct.",
+  "source_table": "url = \"/home/govna/luabcrypt\""
+ },
+ {
+  "module": "hook_nt_create_file",
+  "version": "0.1-1",
+  "leaf": "parse_error",
+  "reasons": [
+   "no_source_url"
+  ],
+  "url": "...",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: 'url = [[...]]'; no usable external source URL, parse_error correct.",
+  "source_table": "url = [[...]]"
+ },
+ {
+  "module": "mare",
+  "version": "0.0.1-1",
+  "leaf": "parse_error",
+  "reasons": [
+   "no_source_url"
+  ],
+  "url": "",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: ''; no usable external source URL, parse_error correct.",
+  "source_table": ""
+ },
+ {
+  "module": "lspec",
+  "version": "0.0-1",
+  "leaf": "parse_error",
+  "reasons": [
+   "no_source_url"
+  ],
+  "url": "",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: \"url = '',\\n  dir = 'lspec'\"; no usable external source URL, parse_error correct.",
+  "source_table": "url = '',\n  dir = 'lspec'"
+ },
+ {
+  "module": "kong-plugin-kong-rhsso",
+  "version": "0.2.0-1",
+  "leaf": "parse_error",
+  "reasons": [
+   "no_source_url"
+  ],
+  "url": ".",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: 'url = \".\",'; no usable external source URL, parse_error correct.",
+  "source_table": "url = \".\","
+ },
+ {
+  "module": "moonglfw",
+  "version": "1.0-1",
+  "leaf": "parse_error",
+  "reasons": [
+   "no_source_url"
+  ],
+  "url": "",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: 'url = \"\",'; no usable external source URL, parse_error correct.",
+  "source_table": "url = \"\","
+ },
+ {
+  "module": "luabatteries",
+  "version": "0.1",
+  "leaf": "parse_error",
+  "reasons": [
+   "no_source_url"
+  ],
+  "url": "",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: '(no source table)'; no usable external source URL, parse_error correct.",
+  "source_table": "(no source table)"
+ },
+ {
+  "module": "wespike",
+  "version": "0.0-1",
+  "leaf": "parse_error",
+  "reasons": [
+   "no_source_url"
+  ],
+  "url": "",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "Read source table: 'url = \"\"'; no usable external source URL, parse_error correct.",
+  "source_table": "url = \"\""
+ },
+ {
+  "module": "kong-oauth2-ext",
+  "version": "0.0.1-0",
+  "leaf": "parse_error",
+  "reasons": [
+   "no_source_url"
+  ],
+  "url": "git:github.com/shevaha201/kong-plugin",
+  "tag": null,
+  "branch": null,
+  "md5_present": false,
+  "agree": true,
+  "manual_note": "malformed 'git:github.com/...' scheme, no usable URL: parse_error correct.",
+  "source_table": "url = \"git:github.com/shevaha201/kong-plugin\""
+ }
+]

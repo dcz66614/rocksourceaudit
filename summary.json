@@ -1,0 +1,181 @@
+{
+ "pilot": {
+  "n_total": 400,
+  "eligible": 397,
+  "track_a": 98,
+  "headline": 0.24685138539042822,
+  "wilson95_superpopulation": [
+   0.2069966450821544,
+   0.29155839511327436
+  ],
+  "cluster_ci95": [
+   0.1618798955613577,
+   0.3514285714285714
+  ],
+  "clusters": 278,
+  "leaf": {
+   "track_a": 98,
+   "clean": 220,
+   "track_b": 79,
+   "parse_error": 3
+  },
+  "reasons": {
+   "A1_vcs_branch": 50,
+   "A1_vcs_moving_tag": 1,
+   "B_archive_no_md5": 79,
+   "A1_vcs_unpinned_head": 42,
+   "A2_moving_archive": 3,
+   "A3_plaintext_no_md5": 2
+  },
+  "active": {
+   "n": 140,
+   "track_a": 12,
+   "rate": 0.08571428571428572,
+   "reasons": {
+    "B_archive_no_md5": 44,
+    "A1_vcs_branch": 4,
+    "A1_vcs_unpinned_head": 6,
+    "A2_moving_archive": 2
+   }
+  },
+  "stale": {
+   "n": 257,
+   "track_a": 86,
+   "rate": 0.3346303501945525,
+   "reasons": {
+    "A1_vcs_branch": 46,
+    "A1_vcs_moving_tag": 1,
+    "B_archive_no_md5": 35,
+    "A1_vcs_unpinned_head": 36,
+    "A2_moving_archive": 1,
+    "A3_plaintext_no_md5": 2
+   }
+  },
+  "active_n": 140,
+  "active_a": 12,
+  "active_rate": 0.08571428571428572,
+  "stale_n": 257,
+  "stale_rate": 0.3346303501945525,
+  "largest_cluster": [
+   "maintainer:masatoshi fukunaga",
+   37
+  ],
+  "loo_rate": 0.2722222222222222,
+  "track_b": 79,
+  "manski": [
+   0.245,
+   0.2525
+  ],
+  "sensitivities": {
+   "git_github_plaintext_if_counted": {
+    "git_github_total": 154,
+    "currently_clean_or_b": 95,
+    "headline_if_counted": 0.48614609571788414
+   },
+   "branch_field_versionlike_value": {
+    "n": 12,
+    "headline_if_reclassified_clean": 0.21662468513853905
+   }
+  }
+ },
+ "main": {
+  "n_total": 1408,
+  "eligible": 1398,
+  "track_a": 371,
+  "headline": 0.265379113018598,
+  "wilson95_superpopulation": [
+   0.24289931271822168,
+   0.2891448212267262
+  ],
+  "cluster_ci95": [
+   0.18893129770992367,
+   0.3616262482168331
+  ],
+  "clusters": 818,
+  "leaf": {
+   "track_b": 269,
+   "clean": 758,
+   "track_a": 371,
+   "parse_error": 10
+  },
+  "reasons": {
+   "B_archive_no_md5": 269,
+   "A1_vcs_unpinned_head": 170,
+   "A1_vcs_branch": 158,
+   "A3_git_plaintext_non_github": 3,
+   "A2_moving_archive": 8,
+   "A1_vcs_moving_tag": 19,
+   "A3_plaintext_no_md5": 13,
+   "A3_vcs_plaintext_http": 2
+  },
+  "active": {
+   "n": 472,
+   "track_a": 43,
+   "rate": 0.09110169491525423,
+   "reasons": {
+    "B_archive_no_md5": 151,
+    "A3_git_plaintext_non_github": 1,
+    "A1_vcs_unpinned_head": 20,
+    "A2_moving_archive": 6,
+    "A1_vcs_moving_tag": 4,
+    "A3_plaintext_no_md5": 2,
+    "A1_vcs_branch": 9,
+    "A3_vcs_plaintext_http": 2
+   }
+  },
+  "stale": {
+   "n": 926,
+   "track_a": 328,
+   "rate": 0.3542116630669546,
+   "reasons": {
+    "B_archive_no_md5": 118,
+    "A1_vcs_unpinned_head": 150,
+    "A1_vcs_branch": 149,
+    "A1_vcs_moving_tag": 15,
+    "A2_moving_archive": 2,
+    "A3_plaintext_no_md5": 11,
+    "A3_git_plaintext_non_github": 2
+   }
+  },
+  "active_n": 472,
+  "active_a": 43,
+  "active_rate": 0.09110169491525423,
+  "stale_n": 926,
+  "stale_rate": 0.3542116630669546,
+  "largest_cluster": [
+   "maintainer:masatoshi fukunaga",
+   131
+  ],
+  "loo_rate": 0.292817679558011,
+  "track_b": 269,
+  "manski": [
+   0.2634943181818182,
+   0.2705965909090909
+  ],
+  "sensitivities": {
+   "git_github_plaintext_if_counted": {
+    "git_github_total": 527,
+    "currently_clean_or_b": 314,
+    "headline_if_counted": 0.4899856938483548
+   },
+   "branch_field_versionlike_value": {
+    "n": 39,
+    "headline_if_reclassified_clean": 0.2374821173104435
+   }
+  }
+ },
+ "frame": 1408,
+ "manifest_sha256": "cde8588970ebf387e4ae43d1ce105468f332b057c2c9264554dfbd5c73e3ce4c",
+ "date": "2026-12-25",
+ "revision": "R2 post-review corrections (see SPEC_FREEZE addendum)",
+ "audit": {
+  "n": 80,
+  "agree": 80,
+  "leaf": {
+   "track_a": 32,
+   "track_b": 16,
+   "clean": 22,
+   "parse_error": 10
+  }
+ }
+}

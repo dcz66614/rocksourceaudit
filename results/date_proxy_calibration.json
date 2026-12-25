@@ -1,0 +1,182 @@
+[
+ {
+  "module": "lua-resty-oauth-proxy",
+  "generation_utc": "2022-10-21T08:08:40.355519+00:00",
+  "last_modified": "2022-10-21T08:08:40+00:00",
+  "abs_diff_seconds": 0.355519
+ },
+ {
+  "module": "hump",
+  "generation_utc": "2018-04-08T13:04:14.839505+00:00",
+  "last_modified": "2018-04-08T13:04:14+00:00",
+  "abs_diff_seconds": 0.839505
+ },
+ {
+  "module": "lunatic",
+  "generation_utc": "2026-10-24T16:47:35.676264+00:00",
+  "last_modified": "2026-10-24T16:47:35+00:00",
+  "abs_diff_seconds": 0.676264
+ },
+ {
+  "module": "xerceslua",
+  "generation_utc": "2022-09-21T07:23:03.815978+00:00",
+  "last_modified": "2022-09-21T07:23:03+00:00",
+  "abs_diff_seconds": 0.815978
+ },
+ {
+  "module": "chaboksms",
+  "generation_utc": "2021-10-20T15:46:33.415137+00:00",
+  "last_modified": "2021-10-20T15:46:33+00:00",
+  "abs_diff_seconds": 0.415137
+ },
+ {
+  "module": "csv2lua",
+  "generation_utc": "2026-08-04T09:43:32.549631+00:00",
+  "last_modified": "2026-08-04T09:43:32+00:00",
+  "abs_diff_seconds": 0.549631
+ },
+ {
+  "module": "santoku-markdown",
+  "generation_utc": "2026-12-23T19:29:16.920435+00:00",
+  "last_modified": "2026-12-23T19:29:16+00:00",
+  "abs_diff_seconds": 0.920435
+ },
+ {
+  "module": "ena",
+  "generation_utc": "2023-07-31T11:44:31.962157+00:00",
+  "last_modified": "2023-07-31T11:44:32+00:00",
+  "abs_diff_seconds": 0.037843
+ },
+ {
+  "module": "lualife",
+  "generation_utc": "2024-03-15T22:59:19.538205+00:00",
+  "last_modified": "2024-03-15T22:59:19+00:00",
+  "abs_diff_seconds": 0.538205
+ },
+ {
+  "module": "subclass",
+  "generation_utc": "2025-10-05T18:38:44.529775+00:00",
+  "last_modified": "2025-10-05T18:38:44+00:00",
+  "abs_diff_seconds": 0.529775
+ },
+ {
+  "module": "close-stack",
+  "generation_utc": "2026-07-08T20:57:38.670896+00:00",
+  "last_modified": "2026-07-08T20:57:38+00:00",
+  "abs_diff_seconds": 0.670896
+ },
+ {
+  "module": "regex",
+  "generation_utc": "2024-05-21T01:35:47.867435+00:00",
+  "last_modified": "2024-05-21T01:35:47+00:00",
+  "abs_diff_seconds": 0.867435
+ },
+ {
+  "module": "kong-plugin-oidc",
+  "generation_utc": "2021-07-23T09:15:21.512868+00:00",
+  "last_modified": "2021-07-23T09:15:21+00:00",
+  "abs_diff_seconds": 0.512868
+ },
+ {
+  "module": "bufio",
+  "generation_utc": "2025-05-22T07:22:39.287965+00:00",
+  "last_modified": "2025-05-22T07:22:39+00:00",
+  "abs_diff_seconds": 0.287965
+ },
+ {
+  "module": "duet.nvim",
+  "generation_utc": "2026-12-24T00:15:17.345395+00:00",
+  "last_modified": "2026-12-24T00:15:17+00:00",
+  "abs_diff_seconds": 0.345395
+ },
+ {
+  "module": "morse",
+  "generation_utc": "2015-02-04T02:27:40.547000+00:00",
+  "last_modified": "2015-02-04T02:27:40+00:00",
+  "abs_diff_seconds": 0.547
+ },
+ {
+  "module": "metamodule",
+  "generation_utc": "2026-03-09T04:49:12.070159+00:00",
+  "last_modified": "2026-03-09T04:49:12+00:00",
+  "abs_diff_seconds": 0.070159
+ },
+ {
+  "module": "couyards.sile",
+  "generation_utc": "2023-08-05T17:09:10.259249+00:00",
+  "last_modified": "2023-08-05T17:09:10+00:00",
+  "abs_diff_seconds": 0.259249
+ },
+ {
+  "module": "lc_lang",
+  "generation_utc": "2026-08-08T19:37:43.465061+00:00",
+  "last_modified": "2026-08-08T19:37:43+00:00",
+  "abs_diff_seconds": 0.465061
+ },
+ {
+  "module": "editorconfig-core",
+  "generation_utc": "2019-10-04T17:38:30.713916+00:00",
+  "last_modified": "2019-10-04T17:38:30+00:00",
+  "abs_diff_seconds": 0.713916
+ },
+ {
+  "module": "semver",
+  "generation_utc": "2016-08-04T10:33:27.088000+00:00",
+  "last_modified": "2016-08-04T10:33:27+00:00",
+  "abs_diff_seconds": 0.088
+ },
+ {
+  "module": "mjolnir.lx.lockscreen",
+  "generation_utc": "2016-02-06T18:08:25.896000+00:00",
+  "last_modified": "2016-02-06T18:08:25+00:00",
+  "abs_diff_seconds": 0.896
+ },
+ {
+  "module": "cm-unicode",
+  "generation_utc": "2026-12-25T08:03:17.868960+00:00",
+  "last_modified": "2026-12-25T08:03:17+00:00",
+  "abs_diff_seconds": 0.86896
+ },
+ {
+  "module": "smsgora",
+  "generation_utc": "2026-11-11T21:44:39.631373+00:00",
+  "last_modified": "2026-11-11T21:44:39+00:00",
+  "abs_diff_seconds": 0.631373
+ },
+ {
+  "module": "geo",
+  "generation_utc": "2018-04-21T01:20:38.434672+00:00",
+  "last_modified": "2018-04-21T01:20:38+00:00",
+  "abs_diff_seconds": 0.434672
+ },
+ {
+  "module": "kong-plugin-subdomain-as-header",
+  "generation_utc": "2022-12-28T23:57:24.645169+00:00",
+  "last_modified": "2022-12-28T23:57:24+00:00",
+  "abs_diff_seconds": 0.645169
+ },
+ {
+  "module": "wait",
+  "generation_utc": "2025-07-20T05:58:38.104914+00:00",
+  "last_modified": "2025-07-20T05:58:38+00:00",
+  "abs_diff_seconds": 0.104914
+ },
+ {
+  "module": "videur",
+  "generation_utc": "2014-10-27T11:14:02.438000+00:00",
+  "last_modified": "2014-10-27T11:14:02+00:00",
+  "abs_diff_seconds": 0.438
+ },
+ {
+  "module": "colorise",
+  "generation_utc": "2015-09-12T10:44:48.304000+00:00",
+  "last_modified": "2015-09-12T10:44:48+00:00",
+  "abs_diff_seconds": 0.304
+ },
+ {
+  "module": "string-format-all",
+  "generation_utc": "2024-06-24T23:55:20.791670+00:00",
+  "last_modified": "2024-06-24T23:55:20+00:00",
+  "abs_diff_seconds": 0.79167
+ }
+]

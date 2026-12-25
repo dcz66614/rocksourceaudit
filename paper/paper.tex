@@ -1,0 +1,101 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}\usepackage{booktabs,hyperref,graphicx}
+\title{RockSourceAudit: Mutable External Sources in Rockspec-Only LuaRocks Packages}
+\author{P104R}\date{2026-12-25}
+\begin{document}\maketitle
+\begin{abstract}
+When a LuaRocks package's latest stable version ships only a rockspec,
+installation must fetch source from the external URL in that rockspec.
+We census all 1,408 such rocks in the LuaRocks manifest
+(sha256 cde85889\ldots, 2026-12-25). Of 1,398 parseable rocks,
+371 (26.5\%) fetch mutable or plaintext source (Track A): unpinned
+VCS HEAD, a branch, a moving tag name, a moving-branch archive, or
+plaintext transport. A further 269 (19.2\%) fetch a version-pinned
+archive with no md5 (Track B, reported separately). Rocks uploaded
+since 2025 still show 9.1\% Track A, versus 35.4\% for older uploads.
+We release a static, zero-Lua-execution CLI, \texttt{rock-source-audit}.
+\end{abstract}
+\section{Introduction}
+LuaRocks rockspecs declare \texttt{source.url} plus optional
+\texttt{tag}, \texttt{branch} and \texttt{md5}. If a \texttt{.src.rock}
+exists, installers can use the mirrored source; for rockspec-only
+releases the external reference is the supply chain. A branch or
+unpinned HEAD means the same version string can install different code
+over time; plaintext transport without a checksum admits substitution.
+LuaRocks 3.8.0 auto-converts \texttt{git://github.com} to
+\texttt{git+https}, so we do not count GitHub \texttt{git://} as
+plaintext; Section~3 reports that sensitivity explicitly.
+\section{Method}
+Frame: \texttt{manifest.json} (5,989 modules); latest stable version
+per module (token-boundary prerelease exclusion; numeric version
+ordering) whose arch list is exactly \texttt{[rockspec]}: 1,408 rocks.
+Each rockspec was fetched from luarocks.org and parsed statically
+(string literals, local-variable concatenation, ternary locals, local
+table fields, simple if/else assignments and long-bracket strings
+resolved; no Lua executed). Expressions that cannot be evaluated
+exactly are parse errors, never guessed. Track A, Track B, clean and
+parse\_error follow the frozen spec; a post-review addendum itemises
+implementation corrections that brought the code back to that spec
+(frame 1,415$\to$1,408, headline 26.6\%$\to$26.5\%). Pilot (n=400,
+seed 10451) passed all gates: Track A 24.7\%, active 8.6\%, parse
+error 0.75\%, leave-largest-cluster-out 27.2\%. Upload date uses the
+storage generation header, calibrated against Last-Modified on 30
+random rockspecs (same calendar date 30/30, max difference under
+one second). Maintainer clusters use the maintainer field, else
+homepage host+owner, else module name. This is a census, so there is
+no sampling error; the Wilson interval below is a superpopulation
+interval only and is labelled as such.
+\section{Results}
+\begin{table}[h]\centering\begin{tabular}{lrr}\toprule
+Leaf & n & \% of eligible\\\midrule
+Track A & 371 & 26.5\\
+Track B & 269 & 19.2\\
+Clean & 758 & 54.2\\
+Parse error & 10 & ---\\\bottomrule\end{tabular}
+\caption{Census of 1,408 rockspec-only latest-stable rocks; eligible 1,398.}
+\end{table}
+Reasons overlap: unpinned HEAD 170, branch 158, moving tag 19,
+plaintext without md5 13, moving archive 8, non-GitHub
+\texttt{git://} 3, VCS-over-http 2. Wilson superpopulation 95\% CI
+is 24.3--28.9\%; maintainer-cluster bootstrap CI is 18.9--36.2\%
+(818 clusters); excluding the largest cluster (131 clean modern
+rocks) raises the headline to 29.3\%. Manski bounds over parse errors
+are 26.3--27.1\%. Active uploads ($\ge$2025) are 43/472 = 9.1\%
+(unpinned HEAD 20, branch 9, moving archive 6, moving tag 4,
+plaintext 2, VCS-over-http 2, non-GitHub git 1); older uploads
+328/926 = 35.4\%, dominated by unpinned HEAD (150) and branch (149).
+The active rate is lower mainly because recent rockspecs more often
+pin a tag, but roughly one in eleven recent uploads still fetches
+mutable or plaintext source.
+Sensitivities: 527 eligible rocks use \texttt{git://github.com}, of
+which 314 are currently clean or Track B; counting them as plaintext
+would raise the headline to 49.0\%. They are excluded only because
+LuaRocks $\ge$3.8 rewrites them to https, so users on older LuaRocks
+face the higher figure. Conversely, 39 Track A cases are branch
+fields holding a version-like value (a common Kong-plugin template
+sets \texttt{branch = package\_version}); reclassifying those as
+clean would lower the headline to 23.7\%. The frozen definition
+counts any branch field as mutable, since a branch ref can move
+even when its name looks like a version.
+An 80-case audit across all leaf classes (32/16/22/10) agreed 80/80
+(single annotator, LLM-assisted; one-sided 95\% CP upper bound 3.7\%).
+\section{Tool}
+\texttt{rock-source-audit <module>} or a local \texttt{.rockspec} path
+prints JSON; exit 1 for Track A, 0 for clean/Track B, 2 for errors.
+\texttt{--strict-b} also flags Track B. For module targets the CLI
+checks the manifest arch list and reports \texttt{rockspec\_only},
+warning when a mirrored \texttt{.src.rock} exists. Live checks:
+\texttt{mkdir} exit 0 (tagged), \texttt{luatd} exit 1 (branch
+master), \texttt{inspect} exit 0 (Track B), \texttt{log4l} exit 1
+with \texttt{rockspec\_only=false}. 34 unit tests.
+\section{Limitations}
+Static analysis cannot see computed URLs beyond the supported forms
+(10 parse errors, bounded by Manski). Tags can be force-moved; we do
+not measure that. Upload date is a storage-header proxy. We measure
+declared references, not whether upstream actually changed.
+\section{References}
+LuaRocks manifest, https://luarocks.org/manifest.json (2026-12-25).
+LuaRocks changelog 3.8.0, git://github.com auto-conversion,
+https://raw.githubusercontent.com/luarocks/luarocks/master/CHANGELOG.md
+(read 2026-12-25).
+\end{document}
